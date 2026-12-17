@@ -1,12 +1,12 @@
 <div align="center">
 
-# Orbit
+# Orbit Workflow
 
 **Your goals, projects and tasks as a living 3D mind map.**
 
 One goal sits at the center. Projects orbit around it, tasks branch off the projects, and every branch fills its progress ring as you get things done.
 
-![Orbit in the Notebook theme](docs/theme-notebook.jpg)
+![Orbit Workflow in the Notebook theme](docs/theme-notebook.jpg)
 
 `Single HTML file` · `No build step` · `No dependencies` · `Works offline`
 
@@ -14,9 +14,9 @@ One goal sits at the center. Projects orbit around it, tasks branch off the proj
 
 ---
 
-## Why Orbit
+## Why Orbit Workflow
 
-To-do lists are flat, but plans aren't. Orbit shows how your work connects: which project a task serves, what is blocked, and how far along each branch is. You can see it all on one screen, rotate it in 3D, or flatten it to 2D when you want to get things done.
+To-do lists are flat, but plans aren't. Orbit Workflow shows how your work connects: which project a task serves, what is blocked, and how far along each branch is. You can see it all on one screen, rotate it in 3D, or flatten it to 2D when you want to get things done.
 
 ## Features
 
@@ -43,7 +43,7 @@ To-do lists are flat, but plans aren't. Orbit shows how your work connects: whic
 
 ## Getting started
 
-Orbit is a single file. There is nothing to install.
+Orbit Workflow is a single file. There is nothing to install.
 
 ```bash
 git clone https://github.com/c0de-Band1T/orbit-mind-map.git

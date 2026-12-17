@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Mission map</title>
+<title>Orbit Workflow</title>
 <meta name="claude:search" content="A 3D mind map for planning projects and tasks. Each project is a glowing node that branches into tasks and smaller subtasks, with status, priority, due dates and notes, and progress rings that fill as work gets done. You can rotate it in space or flatten it to 2D, switch between five themes (deep space, grid notebook, pastel, deep ocean, firefly forest), drag nodes anywhere, brain-dump ideas into it, and have Claude break any task into steps. Similar to a mind map, task tree or outliner.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -157,7 +157,7 @@ textarea.inp{resize:vertical;line-height:1.5}
 
 <header>
  <div class="brand">
-  <h1>Mission map</h1>
+  <h1>Orbit Workflow</h1>
   <div class="stat"><div class="bar"><i id="barf"></i></div><span id="stat">Loading…</span></div>
  </div>
  <div class="tools">
@@ -556,7 +556,7 @@ $('nextl').onclick=e=>{const b=e.target.closest('button');if(b){select(b.dataset
 /* ---------- copy for Claude ---------- */
 function exportText(){
  const M={todo:'[ ]',doing:'[~]',done:'[x]',parked:'[-]'},P=['','','(medium) ','(HIGH) '];
- const out=['# Mission map — exported '+todayStr(),'Legend: [ ] to do · [~] doing · [x] done · [-] parked','Tip for Claude: this is my task tree. Read it, then help me with the node I name.',''];
+ const out=['# Orbit Workflow — exported '+todayStr(),'Legend: [ ] to do · [~] doing · [x] done · [-] parked','Tip for Claude: this is my task tree. Read it, then help me with the node I name.',''];
  const w=(n,d)=>{
   out.push('  '.repeat(d)+'- '+M[n.status]+' '+P[n.prio]+n.title+(n.due?' — due '+n.due:'')+(n._kids.length?' ('+n._done+'/'+n._tot+' done)':''));
   if(n.notes)n.notes.split('\n').forEach(l=>l.trim()&&out.push('  '.repeat(d+1)+'> '+l.trim()));
