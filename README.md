@@ -8,6 +8,8 @@ One goal sits at the center. Projects orbit around it, tasks branch off the proj
 
 ![Orbit Workflow in the Notebook theme](docs/theme-notebook.jpg)
 
+**[▶ Try it live](https://c0de-band1t.github.io/Orbit-Workflow/)**
+
 `Single HTML file` · `No build step` · `No dependencies` · `Works offline`
 
 </div>
@@ -46,14 +48,16 @@ To-do lists are flat, but plans aren't. Orbit Workflow shows how your work conne
 Orbit Workflow is a single file. There is nothing to install.
 
 ```bash
-git clone https://github.com/c0de-Band1T/orbit-mind-map.git
-cd orbit-mind-map
+git clone https://github.com/c0de-Band1T/Orbit-Workflow.git
+cd Orbit-Workflow
 open index.html        # macOS, or just double-click the file
 ```
 
 Your map is saved in your browser automatically.
 
-**Host it for free** with GitHub Pages: go to **Settings → Pages**, choose the `main` branch, and your map will be live at `https://c0de-Band1T.github.io/orbit-mind-map/`.
+**Or just use it online:** [c0de-band1t.github.io/Orbit-Workflow](https://c0de-band1t.github.io/Orbit-Workflow/)
+
+**Host your own copy for free:** fork the repo, then go to **Settings → Pages** and deploy from `main`.
 
 > **Note:** your map is stored in your browser's local storage. Use **Copy** to export a text backup now and then, and remember that clearing site data erases the map.
 
@@ -93,7 +97,7 @@ Your map is saved in your browser automatically.
 ## Project structure
 
 ```
-orbit-mind-map/
+Orbit-Workflow/
 ├── index.html      # the whole app: markup, styles and logic
 ├── docs/           # screenshots used in this README
 ├── LICENSE
